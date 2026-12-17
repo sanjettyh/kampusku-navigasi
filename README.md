@@ -1,17 +1,42 @@
-# kampusku_nav
+# KampusKu - Navigasi dan Routing Flutter
 
-A new Flutter project.
+Tugas II Pemrograman Mobile II (IF-024)
+Universitas Teknologi Bandung, Program Studi Teknik Informatika
 
-## Getting Started
+**Nama:** Muhammad Ihsanuddin
+**NIM:** 24552011330
+**Kelas:** TIF RP 24A CID
+**Dosen:** Sutani, M.T.
 
-This project is a starting point for a Flutter application.
+## Deskripsi
 
-A few resources to get you started if this is your first Flutter project:
+Aplikasi KampusKu adalah praktikum navigasi dan routing di Flutter (Kegiatan Praktik 9.3). Pengguna memilih mata kuliah dari Beranda, melihat Detail Mata Kuliah, lalu menambah tugas lewat Form Tugas.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Fitur Navigasi
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Named routes dengan `onGenerateRoute` (`AppRoutes.generate`)
+- Mengirim data lewat `arguments` dan mengembalikannya dengan `Navigator.pop` serta `await`
+- Penanganan rute tidak dikenal (halaman 404)
+- `PopScope` untuk konfirmasi sebelum keluar dari form yang sudah diisi
+- `pushNamedAndRemoveUntil` untuk kembali ke Beranda dari halaman error
+
+## Struktur Kode
+
+```
+lib/
+  main.dart
+  models.dart
+  routes.dart
+  pages/
+    beranda_page.dart
+    detail_matkul_page.dart
+    form_tugas_page.dart
+    not_found_page.dart
+```
+
+## Cara Menjalankan
+
+```
+flutter pub get
+flutter run
+```
